@@ -1,6 +1,6 @@
 # Oral Disease Classification Using CNN
 
-**Prepared by:** Aya Khalad & Basmala Hesham
+
 
 An educational image-classification experiment that uses a convolutional
 neural network (CNN) to classify oral disease images into **six categories**.
